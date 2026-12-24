@@ -1,0 +1,39 @@
+# --- Secrets and credentials: never commit ---
+.aws/
+credentials
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+.env
+.env.*
+*.secret
+secrets.*
+
+# --- Terraform / IaC state (can contain secrets) ---
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+
+# --- OS and editor files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# --- Logs and temp files ---
+*.log
+*.tmp
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Node ---
+node_modules/
