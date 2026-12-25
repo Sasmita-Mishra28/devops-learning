@@ -105,4 +105,6 @@ Permission numbers: read = 4, write = 2, execute = 1. `755` = `rwxr-xr-x`.
 
 ## What I learned / challenges
 
-- 
+-  Practised ls, cd, mkdir and chmod.
+- Learned that chmod 400 is needed for SSH key files.
+
