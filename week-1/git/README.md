@@ -80,4 +80,8 @@ Please tell me who you are	Run the Part 2 config commands
 - Practised git diff --staged
 - this line is a mistake
 - Practised a full branch and Pull Request flow
+ HEAD
 - Line from branch A
+
+- Line from branch B
+ conflict-b
