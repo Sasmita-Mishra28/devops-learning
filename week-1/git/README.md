@@ -74,4 +74,6 @@ git push origin main
 
 ## What I learned / challenges
 
-- 
+- Error	
+git is not recognized	Open a new PowerShell window after installing
+Please tell me who you are	Run the Part 2 config commands
