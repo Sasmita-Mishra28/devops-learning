@@ -4,7 +4,13 @@ Record every `AccessDenied` / `UnauthorizedOperation` error here, then share it 
 
 | # | Date | Task | Service | Action that failed | Error message (short) | Permission requested | Status |
 |---|---|---|---|---|---|---|---|
-| 1 | | | | | | | Pending |
+| – | 25-Dec-2026 | Day 4: AWS CLI and S3 lab | S3, STS | None | No AccessDenied errors | None needed | Done |
+
+### Permissions used per lab
+
+| Lab | Actions used |
+|---|---|
+| Day 4: CLI and S3 | `sts:GetCallerIdentity`, `s3:CreateBucket`, `s3:ListAllMyBuckets`, `s3:ListBucket`, `s3:ListBucketVersions`, `s3:PutObject`, `s3:GetObject`, `s3:GetObjectVersion`, `s3:DeleteObject`, `s3:DeleteObjectVersion`, `s3:PutBucketVersioning`, `s3:GetBucketVersioning`, `s3:PutLifecycleConfiguration`, `s3:GetLifecycleConfiguration`, `s3:DeleteBucket` |
 
 ## How to find the missing permission
 
