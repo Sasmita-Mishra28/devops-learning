@@ -6,11 +6,16 @@ Record every `AccessDenied` / `UnauthorizedOperation` error here, then share it 
 |---|---|---|---|---|---|---|---|
 | – | 25-Dec-2026 | Day 4: AWS CLI and S3 lab | S3, STS | None | No AccessDenied errors | None needed | Done |
 
+| – | 25-Dec-2026 | Day 5: Budget alert | Budgets | None | No AccessDenied errors | None needed | Done |
+| – | 25-Dec-2026 | Day 5: EC2 launch, SSH, cleanup | EC2 | None | No AccessDenied errors | None needed | Done |
+
 ### Permissions used per lab
 
 | Lab | Actions used |
 |---|---|
 | Day 4: CLI and S3 | `sts:GetCallerIdentity`, `s3:CreateBucket`, `s3:ListAllMyBuckets`, `s3:ListBucket`, `s3:ListBucketVersions`, `s3:PutObject`, `s3:GetObject`, `s3:GetObjectVersion`, `s3:DeleteObject`, `s3:DeleteObjectVersion`, `s3:PutBucketVersioning`, `s3:GetBucketVersioning`, `s3:PutLifecycleConfiguration`, `s3:GetLifecycleConfiguration`, `s3:DeleteBucket` |
+| Day 5: Budget | `budgets:ViewBudget`, `budgets:ModifyBudget` |
+| Day 5: EC2 | `ec2:RunInstances`, `ec2:CreateKeyPair`, `ec2:CreateSecurityGroup`, `ec2:AuthorizeSecurityGroupIngress`, `ec2:CreateTags`, `ec2:Describe*`, `ec2:TerminateInstances`, `ec2:DeleteSecurityGroup`, `ec2:DeleteKeyPair` |
 
 ## How to find the missing permission
 
