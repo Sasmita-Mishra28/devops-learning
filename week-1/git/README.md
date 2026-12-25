@@ -85,3 +85,4 @@ Please tell me who you are	Run the Part 2 config commands
 
 - Line from branch B
  conflict-b
+- Bad line I will revert
