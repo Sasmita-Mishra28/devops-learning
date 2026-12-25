@@ -77,3 +77,6 @@ git push origin main
 - Error	
 git is not recognized	Open a new PowerShell window after installing
 Please tell me who you are	Run the Part 2 config commands
+- Practised git diff --staged
+- this line is a mistake
+- Practised a full branch and Pull Request flow
